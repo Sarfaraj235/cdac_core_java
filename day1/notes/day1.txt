@@ -1,0 +1,30 @@
+
+  -> any arithmetic operation which involves byte, short .. automatically converted to int.
+  -> any arithmetic opration involving long and double .. automatically convertded to float.
+     as float holds larger range of value . but there is chance of losing some of least significants bits.
+
+  -> any real no in java considered as double .
+    if we are trying to assign any real value to the float we will get compile tim error.
+    we can overcome this problem by using f / F at the end of value ex- float f = 2.5f;
+
+  -> the required classes will be loaded by the class loader subsystem.
+  
+=== method area == 
+
+  -> metod area (metaspace) hlds loaded class information. one single copy for per jvm.(static membrs, constructor , method)
+
+== heap ==
+
+  -> any dynamically creted objects gets memory in heap. . one single copy for per jvm.
+
+== stack ==
+
+ -> method local information will be stored on stack . separate copy for per thread. (method args, method local vars, returning values.
+
+ -> jvm implicitly cretes two thread i.e main thread, garbage collec thread
+    then class loader loads mainclass byte code into memory also loads required classes . after that jvm call main method inside from main thred.
+    
+== modules ==
+   
+  -> modules are functinally similar classes.
+

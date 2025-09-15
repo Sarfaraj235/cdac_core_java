@@ -1,0 +1,24 @@
+== objects and classes ==
+
+  -> objects and classes are basic concepts of object orinted programming which revolve around real life entities.
+
+  -> data is the most importranat thing in oop.
+
+== contructor ==
+
+  -> constr ia a special methd having the same as class name
+  -> no explicit return type.
+  -> it may be parameterized or non
+
+  -> any data type concanating to string resulting data type will be string.
+
+==  garbage collector ==
+
+  -> garbage collector is a process to identify and delete objects from heap memeroy which are not in use.
+     gc frees up heap memeory after particular object gets dereferenced.
+
+== packages ==
+
+  -> pakages are functionally similar classes and inferface.
+  -> pkg allows us to having similar names of classes(in diff pakages)
+  -> gives more control over access specifiers.

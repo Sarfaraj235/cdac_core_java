@@ -1,0 +1,22 @@
+== constructor chaining == 
+
+  one constructor calling another constructor of the same class is called constryctor chaing.
+
+  -> in java , everything is passed by value whether it is primitive type or reference type.
+
+  -> We don’t run java Test.class because JVM expects only the class name. 
+   If we add .class, JVM thinks Test is a package and class is the class name, which doesn’t exist.
+
+  -> to run packaged classes from anywhere , we must set java specific environment variable Classpath
+     used mainly by jre's class loader to locate and load classes into method area.
+
+    classpath = top of the java package heiarchy.
+
+ === arrays ==
+
+  -> like objects , arrays are also dynamically created and stored on heap. arrays are associated with the class.
+     arrays with same dimesion and same type can have same class i.e length does not matter in this case.
+     for ex legth of array is 10 int and 100 ints can have the same class .
+     one-d int array = [i
+     2D int array = [[i
+     3D -  - = [[i
